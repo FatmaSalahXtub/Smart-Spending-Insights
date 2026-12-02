@@ -1,0 +1,4 @@
+/* TEAM */
+Designer & developer: Fatma Salah
+School: ISIMA Mahdia (LCS 1 D)
+Site: Masroufi - personal expense tracker (Arabic / Francais / English)
